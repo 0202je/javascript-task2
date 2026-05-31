@@ -1,5 +1,13 @@
-#container {
+#student-form {
 display: flex;
 flex-direction: column;
-align-items: center;
+width: 300px;
+margin:auto;
+
+}
+input {
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px; 
 }
