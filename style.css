@@ -1,13 +1,43 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: navy;
+    color: white;
+    font-family: Arial, sans-serif;
+}
 #student-form {
 display: flex;
 flex-direction: column;
 width: 300px;
-margin:auto;
-
+margin: 50px auto;
+padding: 50px;
+border: 2px solid red;
+border-radius: 10px;
+background-color: grey;
 }
 input {
     margin-bottom: 10px;
     border-radius: 5px;
-    border: 1px solid #ccc;
+    border: 2px solid red;
     padding: 5px; 
+}
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}button:hover {
+    background-color: navy;
+}
+#record {
+    margin: 20px auto;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+} 
+h3,ol {
+    padding: 10px;
+    text-align: center;
 }
